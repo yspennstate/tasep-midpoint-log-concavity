@@ -1,5 +1,7 @@
 # Log-concavity of the step TASEP distribution at rounded midpoints
 
+Zenodo: [doi:10.5281/zenodo.24069882](https://doi.org/10.5281/zenodo.24069882) (all versions).
+
 Yitzchak Shmalo
 
 This repository contains the paper and the computations for the following result. Let X(t) = (X_1(t), ..., X_n(t)) be the positions of n particles of the continuous-time totally asymmetric simple exclusion process started from the step configuration X_i(0) = -i, and let p_t(x) = P(X(t) = x) for x in Z^n. Then for every n, every t >= 0 and all a, b in Z^n,
